@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 3 - Introduction to JavaScript</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <h1>JavaScript Basics</h1>
+    </nav>
+
+    <section class="container">
+      <!-- DROPDOWN -->
+      <div class="card">
+        <h2>Dropdown Example</h2>
+        <select id="dropdown">
+          <option value="">-- Select Option --</option>
+          <option value="HTML">HTML</option>
+          <option value="CSS">CSS</option>
+          <option value="JavaScript">JavaScript</option>
+        </select>
+        <p id="dropdownResult"></p>
+      </div>
+
+      <!-- MODAL -->
+      <div class="card">
+        <h2>Modal Example</h2>
+        <button id="openModal">Open Modal</button>
+      </div>
+
+      <!-- FORM -->
+      <div class="card">
+        <h2>Contact Form</h2>
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Your Name" />
+          <input type="email" id="email" placeholder="Your Email" />
+          <button type="submit">Submit</button>
+          <p id="formMessage"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- MODAL CONTENT -->
+    <div class="modal" id="modal">
+      <div class="modal-content">
+        <span id="closeModal">&times;</span>
+        <h3>Hello 👋</h3>
+        <p>This is a simple modal using JavaScript.</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
