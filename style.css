@@ -1,3 +1,4 @@
+/* RESET */
 * {
   margin: 0;
   padding: 0;
@@ -5,44 +6,98 @@
   font-family: Arial, sans-serif;
 }
 
+/* BODY */
 body {
-  background: #f4f4f4;
+  background: url("image.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
+/* NAVBAR */
 .navbar {
   background: #0f172a;
   color: white;
   padding: 15px;
   text-align: center;
+  font-weight: bold;
 }
 
-.container {
-  max-width: 900px;
-  margin: 40px auto;
-  padding: 0 20px;
-}
-
-.card {
-  background: white;
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85));
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
   padding: 20px;
-  margin-bottom: 20px;
-  border-radius: 8px;
 }
 
+.hero-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  margin-bottom: 20px;
+  max-width: 500px;
+}
+
+/* BUTTON */
 button {
-  padding: 10px 20px;
+  padding: 12px 30px;
   border: none;
   background: #38bdf8;
-  color: white;
+  color: #0f172a;
   cursor: pointer;
-  border-radius: 5px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s;
 }
 
-input,
-select {
+button:hover {
+  background: #0ea5e9;
+  transform: translateY(-2px);
+}
+
+/* RESULT CARD */
+.result {
+  margin-top: 30px;
+  background: linear-gradient(135deg, #ffffff, #f8fafc);
+  color: #0f172a;
+  padding: 25px;
+  border-radius: 14px;
   width: 100%;
-  padding: 10px;
-  margin: 10px 0;
+  max-width: 420px;
+  display: none;
+  text-align: left;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  animation: fadeUp 0.6s ease forwards;
+}
+
+/* RESULT TITLE */
+.result h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #0ea5e9;
+  font-size: 1.4rem;
+}
+
+/* RESULT ITEM */
+.result p {
+  background: #f1f5f9;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+/* RESULT LABEL */
+.result p strong {
+  color: #334155;
 }
 
 /* MODAL */
@@ -51,21 +106,69 @@ select {
   position: fixed;
   inset: 0;
   background: rgba(0, 0, 0, 0.6);
+  z-index: 1000;
 }
 
+/* MODAL CONTENT */
 .modal-content {
   background: white;
-  padding: 20px;
+  padding: 25px;
   max-width: 400px;
-  margin: 100px auto;
-  border-radius: 8px;
+  margin: 120px auto;
+  border-radius: 12px;
   position: relative;
+  animation: fadeUp 0.4s ease forwards;
 }
 
+.modal-content h3 {
+  margin-bottom: 15px;
+  text-align: center;
+  color: #0f172a;
+}
+
+/* INPUT & SELECT */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #cbd5f5;
+}
+
+/* CLOSE MODAL */
 #closeModal {
   position: absolute;
   top: 10px;
   right: 15px;
   cursor: pointer;
-  font-size: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-content h2 {
+    font-size: 2rem;
+  }
+
+  .result {
+    max-width: 90%;
+  }
+
+  .modal-content {
+    margin: 80px 15px;
+  }
 }

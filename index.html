@@ -7,47 +7,36 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <nav class="navbar">
-      <h1>JavaScript Basics</h1>
-    </nav>
-
-    <section class="container">
-      <!-- DROPDOWN -->
-      <div class="card">
-        <h2>Dropdown Example</h2>
-        <select id="dropdown">
-          <option value="">-- Select Option --</option>
-          <option value="HTML">HTML</option>
-          <option value="CSS">CSS</option>
-          <option value="JavaScript">JavaScript</option>
-        </select>
-        <p id="dropdownResult"></p>
+    <!-- HERO -->
+    <header class="hero">
+      <div class="hero-content">
+        <h2>Daftar Akun</h2>
+        <p>Silakan daftar dengan mengisi data diri Anda</p>
+        <button id="openModal">Daftar Sekarang</button>
       </div>
 
-      <!-- MODAL -->
-      <div class="card">
-        <h2>Modal Example</h2>
-        <button id="openModal">Open Modal</button>
-      </div>
+      <!-- HASIL SUBMIT -->
+      <div class="result" id="result"></div>
+    </header>
 
-      <!-- FORM -->
-      <div class="card">
-        <h2>Contact Form</h2>
-        <form id="contactForm">
-          <input type="text" id="name" placeholder="Your Name" />
-          <input type="email" id="email" placeholder="Your Email" />
-          <button type="submit">Submit</button>
-          <p id="formMessage"></p>
-        </form>
-      </div>
-    </section>
-
-    <!-- MODAL CONTENT -->
+    <!-- MODAL -->
     <div class="modal" id="modal">
       <div class="modal-content">
         <span id="closeModal">&times;</span>
-        <h3>Hello 👋</h3>
-        <p>This is a simple modal using JavaScript.</p>
+        <h3>Form Pendaftaran</h3>
+
+        <form id="registerForm">
+          <input type="text" id="name" placeholder="Nama Lengkap" />
+          <input type="email" id="email" placeholder="Email" />
+
+          <select id="gender">
+            <option value="">-- Pilih Jenis Kelamin --</option>
+            <option value="Laki-laki">Laki-laki</option>
+            <option value="Perempuan">Perempuan</option>
+          </select>
+
+          <button type="submit">Submit</button>
+        </form>
       </div>
     </div>
 
